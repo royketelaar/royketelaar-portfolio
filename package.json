@@ -22,7 +22,7 @@
     "better-sqlite3": "^12.11.1",
     "eslint": "^10.8.1",
     "nuxt": "^4.5.2",
-    "nuxt-studio": "^1.7.0",
+    "three": "^0.187.0",
     "vue": "^3.5.41",
     "vue-router": "^5.2.0"
   },
@@ -30,6 +30,7 @@
     "@iconify-json/entypo-social": "^1.2.3",
     "@iconify-json/uil": "^1.2.3",
     "@nuxt/test-utils": "^4.1.0",
+    "@types/three": "^0.187.0",
     "@vue/test-utils": "^2.4.11",
     "eslint-config-prettier": "^10.1.8",
     "happy-dom": "^20.11.2",

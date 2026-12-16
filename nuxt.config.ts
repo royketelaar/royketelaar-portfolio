@@ -16,13 +16,22 @@ export default defineNuxtConfig({
     }
   },
 
+  hooks: {
+    // The shooter game (three.js, ~150 KB gzip) only loads when someone spam-clicks; never prefetch it.
+    'build:manifest': (manifest) => {
+      for (const [key, entry] of Object.entries(manifest)) {
+        if (key.startsWith('game/')) entry.prefetch = false
+        entry.dynamicImports = entry.dynamicImports?.filter((d) => !d.startsWith('game/'))
+      }
+    }
+  },
+
   modules: [
     '@nuxt/content',
     '@nuxt/eslint',
     '@nuxt/icon',
     '@nuxt/image',
     '@nuxtjs/tailwindcss',
-    'nuxt-studio',
     '@nuxt/hints',
     '@nuxtjs/i18n'
   ],
@@ -45,15 +54,6 @@ export default defineNuxtConfig({
     mode: 'svg',
     clientBundle: {
       scan: true
-    }
-  },
-
-  studio: {
-    repository: {
-      provider: 'github',
-      owner: 'royketelaar',
-      repo: 'royketelaar-portfolio',
-      branch: 'master'
     }
   }
 })

@@ -1,0 +1,8 @@
+Sound effects for the hidden "Sloopmodus" game.
+
+Source: Superpowers asset packs by Sparklin Labs and contributors
+https://github.com/sparklinlabs/superpowers-asset-packs
+Licence: CC0 1.0 (public domain) - https://creativecommons.org/publicdomain/zero/1.0/
+
+Packs used: western-fps-2d, top-down-shooter, space-shooter.
+Converted to mono 96 kbit/s MP3.

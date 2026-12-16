@@ -13,5 +13,39 @@
   "terms": "Algemiene betingsten (PDF)",
   "termsHref": "/algemene-voorwaarden-fy.pdf",
   "privacy": "Privacyferklearring (PDF)",
-  "privacyHref": "/privacy-verklaring-fy.pdf"
+  "privacyHref": "/privacy-verklaring-fy.pdf",
+  "game": {
+    "label": "Sloopmodus: in sjitspultsje op dizze webside",
+    "title": "Sloopmodus",
+    "loading": "Webside wurdt ombout…",
+    "start": "Klik om te slopen",
+    "controls": "WASD rinne · mûs rjochtsje · klik sjitte · rjochts ynzoome · spaasje springe · shift hurdrinne · 1–7, Q/E of scroll: wapen · R opnij lade · M lûd · Esc skoft",
+    "paused": "Skoft",
+    "resume": "Fierder slopen",
+    "exit": "Werom nei de side",
+    "destroyed": "Sloopt",
+    "damage": "Skea",
+    "reloading": "Opnij lade",
+    "combo": "kombo",
+    "wrecked": "Webside fernield",
+    "fell": "Do fielst fan de webside ôf",
+    "muted": "Lûd út",
+    "restored": "Gjin noed: de side is wer hiel.",
+    "weapons": {
+      "pistol": "Pistoal",
+      "smg": "SMG",
+      "shotgun": "Jachtgewear",
+      "rocket": "Raketsjitter",
+      "grenade": "Granaten",
+      "railgun": "Railgun",
+      "blackhole": "Swart gat"
+    },
+    "taunts": [
+      "Flugger klikke!",
+      "FLUGGER!!",
+      "No net ophâlde!",
+      "Hurder! HURDER!",
+      "NOCH EFKES!!!"
+    ]
+  }
 }

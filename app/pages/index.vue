@@ -1,6 +1,7 @@
 <template>
   <main v-if="home" class="relative min-h-screen py-32">
     <LanguageSwitcher />
+    <SiteShooter />
     <div
       class="fixed inset-0 bg-cover bg-center"
       :style="{ backgroundImage: `url(${backgroundPlaceholder})` }"

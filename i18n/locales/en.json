@@ -13,5 +13,39 @@
   "terms": "Terms and conditions (PDF)",
   "termsHref": "/algemene-voorwaarden-en.pdf",
   "privacy": "Privacy statement (PDF)",
-  "privacyHref": "/privacy-verklaring-en.pdf"
+  "privacyHref": "/privacy-verklaring-en.pdf",
+  "game": {
+    "label": "Demolition mode: a shooter on this website",
+    "title": "Demolition mode",
+    "loading": "Rebuilding the website…",
+    "start": "Click to demolish",
+    "controls": "WASD move · mouse aim · click shoot · right-click zoom · space jump · shift run · 1–7, Q/E or scroll: weapon · R reload · M sound · Esc pause",
+    "paused": "Paused",
+    "resume": "Keep demolishing",
+    "exit": "Back to the site",
+    "destroyed": "Destroyed",
+    "damage": "Damage",
+    "reloading": "Reloading",
+    "combo": "combo",
+    "wrecked": "Website wrecked",
+    "fell": "You fell off the website",
+    "muted": "Sound off",
+    "restored": "Relax: the site is back in one piece.",
+    "weapons": {
+      "pistol": "Pistol",
+      "smg": "SMG",
+      "shotgun": "Shotgun",
+      "rocket": "Rocket launcher",
+      "grenade": "Grenades",
+      "railgun": "Railgun",
+      "blackhole": "Black hole"
+    },
+    "taunts": [
+      "Click faster!",
+      "FASTER!!",
+      "Don't stop now!",
+      "Harder! HARDER!",
+      "ALMOST THERE!!!"
+    ]
+  }
 }

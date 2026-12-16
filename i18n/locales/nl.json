@@ -13,5 +13,39 @@
   "terms": "Algemene voorwaarden (PDF)",
   "termsHref": "/algemene-voorwaarden.pdf",
   "privacy": "Privacyverklaring (PDF)",
-  "privacyHref": "/privacy-verklaring.pdf"
+  "privacyHref": "/privacy-verklaring.pdf",
+  "game": {
+    "label": "Sloopmodus: een schietspel op deze website",
+    "title": "Sloopmodus",
+    "loading": "Website wordt omgebouwd…",
+    "start": "Klik om te slopen",
+    "controls": "WASD lopen · muis richten · klik schieten · rechts inzoomen · spatie springen · shift rennen · 1–7, Q/E of scroll: wapen · R herladen · M geluid · Esc pauze",
+    "paused": "Pauze",
+    "resume": "Verder slopen",
+    "exit": "Terug naar de site",
+    "destroyed": "Gesloopt",
+    "damage": "Schade",
+    "reloading": "Herladen",
+    "combo": "combo",
+    "wrecked": "Website verwoest",
+    "fell": "Je viel van de website af",
+    "muted": "Geluid uit",
+    "restored": "Rustig maar: de site is weer heel.",
+    "weapons": {
+      "pistol": "Pistool",
+      "smg": "SMG",
+      "shotgun": "Shotgun",
+      "rocket": "Raketwerper",
+      "grenade": "Granaten",
+      "railgun": "Railgun",
+      "blackhole": "Zwart gat"
+    },
+    "taunts": [
+      "Sneller klikken!",
+      "SNELLER!!",
+      "Niet stoppen nu!",
+      "Harder! HARDER!",
+      "NOG EVEN!!!"
+    ]
+  }
 }

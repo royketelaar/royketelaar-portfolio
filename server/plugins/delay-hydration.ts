@@ -2,8 +2,7 @@
  * Loads the client JS only after the page is fully loaded, the largest contentful
  * paint has been presented (PerformanceObserver, 1 s fallback) and the browser is
  * idle. Nothing on this page needs JS to render, so the images no longer compete
- * with ~110 KB of scripts (or the ~200 KB Studio prefetch). Nuxt Studio still
- * activates once the JS runs.
+ * with ~110 KB of scripts.
  * Only active in production builds; dev keeps the normal script tags for HMR.
  */
 const ENTRY_SCRIPT = /<script type="module" src="([^"]+)" crossorigin><\/script>/
