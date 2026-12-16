@@ -1,6 +1,6 @@
 ---
 title: Roy Ketelaar - Front-end Developer
-description: Roy Ketelaar, experienced front-end developer. I design and build websites that make sense to users and are technically sound: fast, findable and accessible in line with WCAG and the European Accessibility Act.
+description: "Roy Ketelaar, experienced front-end developer. I design and build websites that make sense to users and are technically sound: fast, findable and accessible in line with WCAG and the European Accessibility Act."
 navigation:
   title: Roy Ketelaar - Front-end Developer
   description: Roy Ketelaar - Front-end Developer
